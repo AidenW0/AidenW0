@@ -1,16 +1,9 @@
-## Hi there 👋
+## Hi there 
 
-<!--
-**AidenW0/AidenW0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ... organizing my github
-- 🌱 I’m currently learning ... C and Python
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+<--
+-  I’m currently working on ... organizing my github
+-  I’m currently learning ... C and Python
 - 💬 Ask me about ...
 - 📫 How to reach me: ... Steam
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ... This template is ok.
 -->
